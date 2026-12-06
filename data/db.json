@@ -1,0 +1,9 @@
+{
+  "products": [],
+  "orders": [],
+  "customers": [],
+  "settlements": [],
+  "auditLog": [],
+  "nextOrderId": 1001,
+  "nextSettlementId": 501
+}
